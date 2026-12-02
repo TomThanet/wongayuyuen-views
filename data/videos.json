@@ -249,7 +249,7 @@
           "views": {
             "youtube": 913,
             "tiktok": 633,
-            "facebook": 145,
+            "facebook": 147,
             "instagram": 473,
             "threads": 48
           }
@@ -495,7 +495,7 @@
           "views": {
             "youtube": 1243,
             "tiktok": 630,
-            "facebook": 226,
+            "facebook": 228,
             "instagram": 1729,
             "threads": 6
           }
@@ -733,8 +733,8 @@
           "views": {
             "youtube": 1206,
             "tiktok": 4408,
-            "facebook": 206,
-            "instagram": 135595,
+            "facebook": 209,
+            "instagram": 136580,
             "threads": 2
           }
         }
@@ -939,8 +939,8 @@
           "views": {
             "youtube": 254,
             "tiktok": 185700,
-            "facebook": 275,
-            "instagram": 352914
+            "facebook": 277,
+            "instagram": 357752
           }
         }
       ],
@@ -1335,8 +1335,8 @@
           "views": {
             "youtube": 11,
             "tiktok": 3447,
-            "facebook": 198,
-            "instagram": 2205,
+            "facebook": 201,
+            "instagram": 2206,
             "threads": 2
           }
         }
@@ -1491,7 +1491,7 @@
           "views": {
             "youtube": 1165,
             "tiktok": 975,
-            "facebook": 235,
+            "facebook": 245,
             "instagram": 1380
           }
         }
@@ -1647,8 +1647,8 @@
           "views": {
             "youtube": 1240,
             "tiktok": 151100,
-            "facebook": 483,
-            "instagram": 23143
+            "facebook": 486,
+            "instagram": 23291
           }
         }
       ],
@@ -1958,7 +1958,7 @@
           "date": "2026-12-02",
           "views": {
             "youtube": 418,
-            "facebook": 17837,
+            "facebook": 17841,
             "instagram": 1195,
             "threads": 11
           }
@@ -2760,5 +2760,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-02T14:38:02.625Z"
+  "updatedAt": "2026-12-02T14:38:52.032Z"
 }
