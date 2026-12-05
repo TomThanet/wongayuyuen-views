@@ -554,7 +554,7 @@
           "date": "2026-12-05",
           "views": {
             "youtube": 1243,
-            "tiktok": 630,
+            "tiktok": 631,
             "facebook": 235,
             "instagram": 1730,
             "threads": 11
@@ -822,7 +822,7 @@
           "date": "2026-12-05",
           "views": {
             "youtube": 1206,
-            "tiktok": 4437,
+            "tiktok": 4443,
             "facebook": 217,
             "instagram": 141727,
             "threads": 7
@@ -1055,7 +1055,7 @@
           "date": "2026-12-05",
           "views": {
             "youtube": 254,
-            "tiktok": 188200,
+            "tiktok": 188600,
             "facebook": 283,
             "instagram": 371308
           }
@@ -1294,7 +1294,7 @@
           "date": "2026-12-05",
           "views": {
             "youtube": 1232,
-            "tiktok": 4060,
+            "tiktok": 4066,
             "instagram": 3295,
             "facebook": 372,
             "threads": 20
@@ -1511,7 +1511,7 @@
           "date": "2026-12-05",
           "views": {
             "youtube": 12,
-            "tiktok": 3451,
+            "tiktok": 3454,
             "facebook": 209,
             "instagram": 2209,
             "threads": 6
@@ -2074,7 +2074,7 @@
           "date": "2026-12-05",
           "views": {
             "youtube": 1318,
-            "tiktok": 14900,
+            "tiktok": 15000,
             "instagram": 1348,
             "facebook": 98629,
             "threads": 17
@@ -2408,7 +2408,7 @@
         {
           "date": "2026-12-05",
           "views": {
-            "youtube": 1358,
+            "youtube": 1359,
             "instagram": 3830,
             "facebook": 13416,
             "threads": 16
@@ -3261,5 +3261,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-05T02:35:20.666Z"
+  "updatedAt": "2026-12-05T11:35:31.655Z"
 }
