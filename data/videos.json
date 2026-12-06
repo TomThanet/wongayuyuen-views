@@ -290,7 +290,8 @@
             "youtube": 913,
             "tiktok": 635,
             "facebook": 158,
-            "instagram": 473
+            "instagram": 473,
+            "threads": 55
           }
         },
         {
@@ -582,7 +583,8 @@
             "youtube": 1244,
             "tiktok": 631,
             "facebook": 237,
-            "instagram": 1730
+            "instagram": 1731,
+            "threads": 13
           }
         },
         {
@@ -865,8 +867,9 @@
           "views": {
             "tiktok": 4449,
             "youtube": 1206,
-            "facebook": 219,
-            "instagram": 142739
+            "facebook": 220,
+            "instagram": 142927,
+            "threads": 9
           }
         },
         {
@@ -1113,8 +1116,8 @@
           "views": {
             "youtube": 254,
             "tiktok": 189000,
-            "facebook": 285,
-            "instagram": 377809
+            "facebook": 286,
+            "instagram": 379611
           }
         },
         {
@@ -1368,14 +1371,8 @@
           "date": "2026-12-06",
           "views": {
             "youtube": 1232,
-            "tiktok": 4074
-          }
-        },
-        {
-          "date": "2026-12-07",
-          "views": {
-            "youtube": 1232,
-            "tiktok": 4080
+            "tiktok": 4073,
+            "threads": 22
           }
         }
       ],
@@ -1600,8 +1597,9 @@
           "views": {
             "youtube": 12,
             "tiktok": 3456,
-            "facebook": 211,
-            "instagram": 2214
+            "facebook": 212,
+            "instagram": 2214,
+            "threads": 8
           }
         },
         {
@@ -1998,7 +1996,7 @@
             "youtube": 1240,
             "tiktok": 152000,
             "facebook": 496,
-            "instagram": 24139
+            "instagram": 24206
           }
         },
         {
@@ -2210,7 +2208,8 @@
           "date": "2026-12-06",
           "views": {
             "youtube": 1318,
-            "tiktok": 15000
+            "tiktok": 15000,
+            "threads": 21
           }
         },
         {
@@ -2395,8 +2394,9 @@
           "date": "2026-12-06",
           "views": {
             "youtube": 418,
-            "facebook": 17855,
-            "instagram": 1195
+            "facebook": 17856,
+            "instagram": 1195,
+            "threads": 23
           }
         },
         {
@@ -2571,7 +2571,8 @@
         {
           "date": "2026-12-06",
           "views": {
-            "youtube": 1361
+            "youtube": 1361,
+            "threads": 18
           }
         },
         {
@@ -3029,14 +3030,8 @@
           "date": "2026-12-06",
           "views": {
             "youtube": 436,
-            "tiktok": 324
-          }
-        },
-        {
-          "date": "2026-12-07",
-          "views": {
-            "youtube": 436,
-            "tiktok": 324
+            "tiktok": 324,
+            "threads": 8
           }
         }
       ],
@@ -3184,8 +3179,9 @@
           "views": {
             "youtube": 1612,
             "tiktok": 368,
-            "facebook": 1348,
-            "instagram": 1937
+            "facebook": 1351,
+            "instagram": 1937,
+            "threads": 746
           }
         },
         {
@@ -3306,7 +3302,8 @@
           "views": {
             "youtube": 59,
             "tiktok": 272,
-            "instagram": 1299
+            "instagram": 1300,
+            "threads": 20
           }
         },
         {
@@ -3433,7 +3430,8 @@
             "youtube": 221,
             "tiktok": 305,
             "facebook": 372,
-            "instagram": 1402
+            "instagram": 1404,
+            "threads": 37
           }
         },
         {
@@ -3501,8 +3499,8 @@
           "date": "2026-12-06",
           "views": {
             "youtube": 12,
-            "facebook": 1169,
-            "instagram": 1308
+            "facebook": 1171,
+            "instagram": 1309
           }
         },
         {
@@ -3526,5 +3524,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-07T14:54:05.993Z"
+  "updatedAt": "2026-12-06T14:13:14.551Z"
 }
