@@ -315,7 +315,10 @@
           "date": "2026-12-09",
           "views": {
             "youtube": 913,
-            "tiktok": 640
+            "tiktok": 640,
+            "facebook": 161,
+            "instagram": 473,
+            "threads": 57
           }
         }
       ],
@@ -625,7 +628,10 @@
           "date": "2026-12-09",
           "views": {
             "youtube": 1245,
-            "tiktok": 636
+            "tiktok": 636,
+            "facebook": 240,
+            "instagram": 1731,
+            "threads": 15
           }
         }
       ],
@@ -927,7 +933,10 @@
           "date": "2026-12-09",
           "views": {
             "youtube": 1206,
-            "tiktok": 4484
+            "tiktok": 4487,
+            "facebook": 222,
+            "instagram": 145091,
+            "threads": 11
           }
         }
       ],
@@ -1191,7 +1200,9 @@
           "date": "2026-12-09",
           "views": {
             "youtube": 254,
-            "tiktok": 190100
+            "tiktok": 190100,
+            "facebook": 288,
+            "instagram": 391120
           }
         }
       ],
@@ -1463,7 +1474,8 @@
           "date": "2026-12-09",
           "views": {
             "youtube": 1232,
-            "tiktok": 4086
+            "tiktok": 4086,
+            "threads": 24
           }
         }
       ],
@@ -1714,7 +1726,10 @@
           "date": "2026-12-09",
           "views": {
             "tiktok": 3456,
-            "youtube": 12
+            "youtube": 12,
+            "facebook": 213,
+            "instagram": 2215,
+            "threads": 10
           }
         }
       ],
@@ -1928,7 +1943,9 @@
           "date": "2026-12-09",
           "views": {
             "youtube": 1165,
-            "tiktok": 977
+            "tiktok": 977,
+            "facebook": 258,
+            "instagram": 1380
           }
         }
       ],
@@ -2143,7 +2160,9 @@
           "date": "2026-12-09",
           "views": {
             "youtube": 1241,
-            "tiktok": 152700
+            "tiktok": 152800,
+            "facebook": 498,
+            "instagram": 25080
           }
         }
       ],
@@ -2373,7 +2392,8 @@
           "date": "2026-12-09",
           "views": {
             "youtube": 1318,
-            "tiktok": 15100
+            "tiktok": 15100,
+            "threads": 25
           }
         }
       ],
@@ -2574,7 +2594,10 @@
         {
           "date": "2026-12-09",
           "views": {
-            "youtube": 418
+            "youtube": 418,
+            "facebook": 17859,
+            "instagram": 1195,
+            "threads": 27
           }
         }
       ],
@@ -2765,7 +2788,8 @@
         {
           "date": "2026-12-09",
           "views": {
-            "youtube": 1364
+            "youtube": 1366,
+            "threads": 20
           }
         }
       ],
@@ -3269,7 +3293,8 @@
           "date": "2026-12-09",
           "views": {
             "youtube": 437,
-            "tiktok": 327
+            "tiktok": 327,
+            "threads": 10
           }
         }
       ],
@@ -3443,7 +3468,8 @@
           "date": "2026-12-09",
           "views": {
             "youtube": 1615,
-            "tiktok": 369
+            "tiktok": 369,
+            "threads": 752
           }
         }
       ],
@@ -3581,7 +3607,8 @@
           "date": "2026-12-09",
           "views": {
             "youtube": 59,
-            "tiktok": 275
+            "tiktok": 275,
+            "threads": 24
           }
         }
       ],
@@ -3726,7 +3753,8 @@
           "date": "2026-12-09",
           "views": {
             "youtube": 221,
-            "tiktok": 308
+            "tiktok": 308,
+            "threads": 39
           }
         }
       ],
@@ -3826,5 +3854,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-08T23:51:35.738Z"
+  "updatedAt": "2026-12-09T02:10:20.329Z"
 }
